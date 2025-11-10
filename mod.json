@@ -1,0 +1,21 @@
+{
+	"geode": "4.9.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "sigmaduckgaming.no_circle_effects",
+	"name": "No Circle Effects",
+	"version": "v1.0.0",
+	"developer": "SigmaDuckGaming",
+	"description": "Removes circle effects on orbs, pads, and portals.",
+	"settings": {
+		"mod_enabled": {
+			"name": "Enabled",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
